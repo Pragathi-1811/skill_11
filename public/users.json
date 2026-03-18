@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Arjun Mehta",
+    "email": "arjun.mehta@newsportal.in",
+    "phone": "+91-98765-43210",
+    "role": "Senior Editor",
+    "city": "Mumbai"
+  },
+  {
+    "id": 2,
+    "name": "Priya Sharma",
+    "email": "priya.sharma@newsportal.in",
+    "phone": "+91-91234-56789",
+    "role": "Correspondent",
+    "city": "Delhi"
+  },
+  {
+    "id": 3,
+    "name": "Rahul Verma",
+    "email": "rahul.verma@newsportal.in",
+    "phone": "+91-87654-32109",
+    "role": "Photojournalist",
+    "city": "Bengaluru"
+  },
+  {
+    "id": 4,
+    "name": "Sneha Iyer",
+    "email": "sneha.iyer@newsportal.in",
+    "phone": "+91-99887-76655",
+    "role": "Sub-Editor",
+    "city": "Chennai"
+  },
+  {
+    "id": 5,
+    "name": "Kiran Reddy",
+    "email": "kiran.reddy@newsportal.in",
+    "phone": "+91-77665-54433",
+    "role": "Reporter",
+    "city": "Hyderabad"
+  },
+  {
+    "id": 6,
+    "name": "Ananya Das",
+    "email": "ananya.das@newsportal.in",
+    "phone": "+91-88990-01122",
+    "role": "Content Strategist",
+    "city": "Kolkata"
+  }
+]

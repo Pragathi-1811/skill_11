@@ -1,0 +1,177 @@
+/* Dashboard.css */
+
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+/* ── Hero ── */
+.dashboard-hero {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.dashboard-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 12px;
+}
+
+.dashboard-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 900;
+  color: var(--text);
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.dashboard-subtitle {
+  font-size: 1.05rem;
+  color: var(--muted);
+  max-width: 560px;
+  margin: 0 auto;
+}
+.dashboard-subtitle code { font-size: 0.9em; }
+
+/* ── Cards Grid ── */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  margin-bottom: 56px;
+}
+
+.dash-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dash-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.25s;
+  border-radius: 16px;
+}
+
+.card-amber::before { background: radial-gradient(circle at top left, #f59e0b18, transparent 60%); }
+.card-teal::before  { background: radial-gradient(circle at top left, #0d948818, transparent 60%); }
+.card-rose::before  { background: radial-gradient(circle at top left, #f43f5e18, transparent 60%); }
+
+.dash-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+.dash-card:hover::before { opacity: 1; }
+.card-amber:hover { border-color: var(--amber); }
+.card-teal:hover  { border-color: var(--teal); }
+.card-rose:hover  { border-color: var(--rose); }
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-icon { font-size: 1.8rem; }
+
+.card-subtitle {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: var(--surface2);
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.card-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.card-desc {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.65;
+  flex: 1;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4px;
+}
+
+.card-tech {
+  font-size: 0.78rem;
+  font-family: 'Courier New', monospace;
+  color: var(--amber);
+}
+.card-teal .card-tech { color: var(--teal); }
+.card-rose .card-tech { color: var(--rose); }
+
+.card-arrow {
+  font-size: 1.2rem;
+  color: var(--muted);
+  transition: transform 0.2s;
+}
+.dash-card:hover .card-arrow { transform: translateX(4px); }
+
+/* ── Concepts ── */
+.concepts-heading {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.concepts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.concept-chip {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.chip-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-family: 'Courier New', monospace;
+  color: var(--amber);
+}
+
+.chip-desc {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
